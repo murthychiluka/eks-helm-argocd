@@ -56,9 +56,9 @@ spec:
       valueFiles:
         - values.yaml
       # You can also override values inline:
-      parameters:
-        - name: replicaCount
-          value: "3"
+      #parameters:
+        #- name: replicaCount
+          #value: "3"
 
   destination:
     server: https://kubernetes.default.svc
