@@ -104,3 +104,8 @@ helm create mychart
     │       └── test-connection.yaml
     └── values.yaml
 ```
+```text
+You change values.yaml → commit → push to Git → ArgoCD polls Git (every ~3 min by default, or instantly via webhook) → detects the diff → auto-syncs (since you have automated: prune+selfHeal) → live cluster updates.
+
+You never need to run kubectl apply, helm upgrade, or touch the cluster directly — Git is the single source of truth.
+```
